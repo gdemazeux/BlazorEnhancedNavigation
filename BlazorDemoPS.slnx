@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../BlazorApp3/BlazorDemo.csproj" Id="730cc2ab-d71f-4882-a533-1ea0ae8471bb" />
+  <Project Path="../WheaterScript/BlazorPageScript.csproj" Id="7164034f-7d98-4658-a3ae-7d1b65bdd806" />
+</Solution>
